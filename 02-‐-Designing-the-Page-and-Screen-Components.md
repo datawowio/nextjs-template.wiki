@@ -1,8 +1,0 @@
-- The page is server-side only.
-- One page can have multiple screens.
-- Utilize Next.js's streaming feature by wrapping each screen with a `<Suspense />` component and preparing a loading skeleton for the `fallback` prop.
-- For each screen, decide which components should be rendered server-side or client-side.
-- Server-side components on the screen should be static/dumb components with no user interaction.
-  - **Note:** Unless you plan to use server actions to submit a form directly to the server.
-- Client-side components on the screen handle business logic, manage user interactions (event handlers), and display dynamic content.
-- Client-side components should be leaf components in the component tree.
